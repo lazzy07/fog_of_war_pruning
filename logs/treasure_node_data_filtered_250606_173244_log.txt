@@ -1,0 +1,1236 @@
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 1; trunk=null; character=null; root=0; action=rumor(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: rumor()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: rumor()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=sail(); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: treasure
+
+Protagonists:
+	Protagonist name: Hawkins
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: sail()
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: sail()
+	Action bitset: {}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+

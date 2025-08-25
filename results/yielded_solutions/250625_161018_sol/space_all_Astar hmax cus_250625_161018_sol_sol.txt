@@ -1,0 +1,211 @@
+
+
+****** Start:space_all , run: 1 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Zoe, Lizard, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+teleport_to_ship(Zoe, Surface, Ship)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 2 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+teleport_to_ship(Zoe, Surface, Ship)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 3 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+teleport_to_ship(Zoe, Surface, Ship)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 4 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Zoe, Lizard, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 5 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 6 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 7 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 8 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Zoe, Lizard, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Zoe, Lizard, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Zoe, Lizard, Surface)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 9 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Lizard, Zoe, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Lizard, Zoe, Surface)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_all , run: 10 , planner: A* hmax cus ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Zoe, Lizard, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+begin_erupt(Surface)
+walk(Lizard, Cave, Surface)
+| make_peace(Lizard, Zoe, Surface)
+| | goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+make_peace(Lizard, Zoe, Surface)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == False & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == False & status(Zoe) == Healthy)
+walk(Zoe, Surface, Cave)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) == Dead & status(Surface) == Uninhabitable)
+***********************************
