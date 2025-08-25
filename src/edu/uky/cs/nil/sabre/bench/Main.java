@@ -1,7 +1,12 @@
 package edu.uky.cs.nil.sabre.bench;
 
 import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.lang.reflect.Field;
+import java.time.LocalDateTime;
 import java.time.ZonedDateTime;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
@@ -11,13 +16,15 @@ import edu.uky.cs.nil.sabre.comp.ActionShuffler;
 import edu.uky.cs.nil.sabre.comp.CompiledAction;
 import edu.uky.cs.nil.sabre.io.DefaultPrinter;
 import edu.uky.cs.nil.sabre.io.Printer;
+import edu.uky.cs.nil.sabre.lazzy.FogOfWarCostFactory;
+import edu.uky.cs.nil.sabre.lazzy.FowardFogOfWarCostFactory;
 import edu.uky.cs.nil.sabre.prog.*;
 import edu.uky.cs.nil.sabre.prog.ProgressionPlanner.Method;
 import edu.uky.cs.nil.sabre.search.Planner;
 import edu.uky.cs.nil.sabre.search.Result;
 import edu.uky.cs.nil.sabre.util.Worker;
 import edu.uky.cs.nil.sabre.util.Worker.Status;
-
+// -Xms256G -Xmx512G -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ParallelRefProcEnabled -XX:+AlwaysPreTouch
 /**
  * Defines the suite of {@link Benchmark benchmark problems} and a set of {@link
  * ProgressionPlanner planners}, runs each planner on each problem, and outputs
@@ -26,9 +33,11 @@ import edu.uky.cs.nil.sabre.util.Worker.Status;
  * @author Stephen G. Ware
  */
 public class Main {
-	
+
+	protected final static String fileName = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyMMdd_HHmmss")) + "_sol";
+
 	/** The number of parallel processes to run tests on */
-	public static final int THREADS = 10;
+	public static final int THREADS = 12;
 
 	/**
 	 * The maximum number of nodes a {@link ProgressionSearch search} may {@link
@@ -63,35 +72,74 @@ public class Main {
 	 * @return a list of benchmark problems
 	 */
 	private static final List<Benchmark> getProblems() {
+		int runType = 3; // 0 - Fast Domains, 1 - Slow Domains, 2 - All Domains, 3 - Tests
 		ArrayList<Benchmark> list = new ArrayList<>();
-		/*						Name				File				Goal	ATL		CTL		EL  */
-		list.add(new Benchmark("bribery", 			"bribery",			1,		5,		5,		2	));
-		list.add(new Benchmark("deerhunter_any",	"deerhunter",		1,		10,		6,		1	));
-		list.add(new Benchmark("deerhunter_both",	"deerhunter",		2,		10,		6,		1	));
-		list.add(new Benchmark("secretagent",		"secretagent",		1,		8,		8,		1	));
-		list.add(new Benchmark("aladdin_any",		"aladdin",			1,		13,		10,		2	));
-		list.add(new Benchmark("aladdin_both",		"aladdin",			2,		13,		10,		2	));
-		list.add(new Benchmark("hospital_any",		"hospital",			1,		11,		5,		3	));
-		list.add(new Benchmark("hospital_both",		"hospital",			2,		11,		5,		3	));
-		list.add(new Benchmark("basketball_any",	"basketball",		1,		7,		5,		2	));
-		list.add(new Benchmark("basketball_both",	"basketball",		2,		7,		5,		2	));
-		list.add(new Benchmark("western",			"western",			1,		8,		5,		1	));
-		list.add(new Benchmark("fantasy_any",		"fantasy",			1,		9,		3,		2	));
-		list.add(new Benchmark("fantasy_two",		"fantasy",			2,		9,		3,		2	));
-		list.add(new Benchmark("fantasy_all",		"fantasy",			3,		9,		3,		2	));
-		list.add(new Benchmark("space_any",			"space",			1,		9,		3,		1	));
-		list.add(new Benchmark("space_two",			"space",			2,		9,		3,		1	));
-		list.add(new Benchmark("space_three",		"space",			3,		9,		3,		1	));
-		list.add(new Benchmark("space_four",		"space",			4,		9,		3,		1	));
-		list.add(new Benchmark("space_all",			"space",			5,		9,		3,		1	));
-		list.add(new Benchmark("raiders",			"raiders",			1,		7,		4,		1	));
-		list.add(new Benchmark("treasure",			"treasure",			1,		4,		4,		3	));
-		list.add(new Benchmark("gramma_any",		"gramma",			1,		6,		5,		2	));
-		list.add(new Benchmark("gramma_win",		"gramma",			2,		6,		5,		2	));
-		list.add(new Benchmark("jailbreak_lose",	"jailbreak",		1,		7,		6,		1	));
-		list.add(new Benchmark("jailbreak_escape",	"jailbreak",		3,		7,		6,		1	));
-		list.add(new Benchmark("jailbreak_revenge",	"jailbreak",		6,		7,		6,		1	));
-		list.add(new Benchmark("lovers",			"lovers",			1,		5,		5,		2	));
+		
+		if(runType == 0){
+			/*						Name				File				Goal	ATL		CTL		EL  */
+			list.add(new Benchmark("bribery", 			"bribery",			1,		5,		5,		2	)); //OK
+			list.add(new Benchmark("deerhunter_any",	"deerhunter",		1,		10,		6,		1	)); //OK
+			list.add(new Benchmark("secretagent",		"secretagent",		1,		8,		8,		1	)); //OK
+			list.add(new Benchmark("hospital_any",		"hospital",			1,		11,		5,		3	)); //OK
+			list.add(new Benchmark("basketball_any",	"basketball",		1,		7,		5,		2	)); //OK
+			list.add(new Benchmark("fantasy_any",		"fantasy",			1,		9,		3,		2	)); //OK
+			list.add(new Benchmark("fantasy_two",		"fantasy",			2,		9,		3,		2	)); //OK
+			list.add(new Benchmark("space_any",			"space",			1,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_two",			"space",			2,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_three",		"space",			3,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_four",		"space",			4,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_all",			"space",			5,		9,		3,		1	)); //OK
+			list.add(new Benchmark("raiders",			"raiders",			1,		7,		4,		1	)); //OK
+			list.add(new Benchmark("treasure",			"treasure",			1,		4,		4,		3	)); //OK
+			list.add(new Benchmark("gramma_any",		"gramma",			1,		6,		5,		2	)); //OK
+			list.add(new Benchmark("gramma_win",		"gramma",			2,		6,		5,		2	)); //OK
+			list.add(new Benchmark("jailbreak_lose",	"jailbreak",		1,		7,		6,		1	)); //OK
+			list.add(new Benchmark("jailbreak_escape",	"jailbreak",		3,		7,		6,		1	)); //OK
+		} else if (runType == 1) {
+			/*						Name				File				Goal	ATL		CTL		EL  */
+			list.add(new Benchmark("deerhunter_both",	"deerhunter",		2,		10,		6,		1	)); //Slow
+			list.add(new Benchmark("aladdin_any",		"aladdin",			1,		13,		10,		2	)); //Slow
+			list.add(new Benchmark("aladdin_both",		"aladdin",			2,		13,		10,		2	)); //Slow
+			list.add(new Benchmark("hospital_both",		"hospital",			2,		11,		5,		3	)); //Slow
+			list.add(new Benchmark("basketball_both",	"basketball",		2,		7,		5,		2	)); //Slow
+			list.add(new Benchmark("western",			"western",			1,		8,		5,		1	)); //Slow
+			list.add(new Benchmark("fantasy_all",		"fantasy",			3,		9,		3,		2	)); //Slow
+			list.add(new Benchmark("jailbreak_revenge",	"jailbreak",		6,		7,		6,		1	)); //Slow
+			list.add(new Benchmark("lovers",			"lovers",			1,		5,		5,		2	)); //Slow
+		} else if (runType == 2){
+			list.add(new Benchmark("bribery", 			"bribery",			1,		5,		5,		2	)); //OK
+			list.add(new Benchmark("deerhunter_any",	"deerhunter",		1,		10,		6,		1	)); //OK
+			list.add(new Benchmark("deerhunter_both",	"deerhunter",		2,		10,		6,		1	)); //Slow
+			list.add(new Benchmark("secretagent",		"secretagent",		1,		8,		8,		1	)); //OK
+			list.add(new Benchmark("aladdin_any",		"aladdin",			1,		13,		10,		2	)); //Slow
+			list.add(new Benchmark("aladdin_both",		"aladdin",			2,		13,		10,		2	)); //Slow
+			list.add(new Benchmark("hospital_any",		"hospital",			1,		11,		5,		3	)); //OK
+			list.add(new Benchmark("hospital_both",		"hospital",			2,		11,		5,		3	)); //Slow
+			list.add(new Benchmark("basketball_any",	"basketball",		1,		7,		5,		2	)); //OK
+			list.add(new Benchmark("basketball_both",	"basketball",		2,		7,		5,		2	)); //Slow
+			list.add(new Benchmark("western",			"western",			1,		8,		5,		1	)); //Slow
+			list.add(new Benchmark("fantasy_any",		"fantasy",			1,		9,		3,		2	)); //OK
+			list.add(new Benchmark("fantasy_two",		"fantasy",			2,		9,		3,		2	)); //OK
+			list.add(new Benchmark("fantasy_all",		"fantasy",			3,		9,		3,		2	)); //Slow
+			list.add(new Benchmark("space_any",			"space",			1,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_two",			"space",			2,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_three",		"space",			3,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_four",		"space",			4,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_all",			"space",			5,		9,		3,		1	)); //OK
+			list.add(new Benchmark("raiders",			"raiders",			1,		7,		4,		1	)); //OK
+			list.add(new Benchmark("treasure",			"treasure",			1,		4,		4,		3	)); //OK
+			list.add(new Benchmark("gramma_any",		"gramma",			1,		6,		5,		2	)); //OK
+			list.add(new Benchmark("gramma_win",		"gramma",			2,		6,		5,		2	)); //OK
+			list.add(new Benchmark("jailbreak_lose",	"jailbreak",		1,		7,		6,		1	)); //OK
+			list.add(new Benchmark("jailbreak_escape",	"jailbreak",		3,		7,		6,		1	)); //OK
+			list.add(new Benchmark("jailbreak_revenge",	"jailbreak",		6,		7,		6,		1	)); //Slow
+			list.add(new Benchmark("lovers",			"lovers",			1,		5,		5,		2	)); //Slow
+		} else if (runType == 3) {
+			//Do the tests
+//			list.add(new Benchmark("space_all",			"space",			5,		9,		3,		1	)); //OK
+			list.add(new Benchmark("space_any",			"space",			1,		9,		3,		1	)); //OK
+		}
+
 		return list;
 	}
 	
@@ -108,6 +156,10 @@ public class Main {
 		ProgressionCostFactory hplus = new RepeatedRootHeuristic.Factory(GraphHeuristic.SUM);
 		ProgressionCostFactory hmax = new RepeatedRootHeuristic.Factory(GraphHeuristic.MAX);
 		ProgressionCostFactory rp = new RepeatedRootHeuristic.Factory(RelaxedPlanHeuristic.FACTORY);
+
+		// Fog of war pruning algorithm
+		ProgressionCostFactory fow_pruning_recurse = new FowardFogOfWarCostFactory(ProgressionCostFactory.TEMPORAL);
+		
 		/*					Name		Search Method				Cost	Heuristic	*/
 		list.add(getPlanner("BFS",		Method.BEST_FIRST,			t,		reach	));
 		list.add(getPlanner("EFS",		Method.EXPLANATION_FIRST,	t,		reach	));
@@ -121,6 +173,20 @@ public class Main {
 		list.add(getPlanner("GFS h+",	Method.GOAL_FIRST,			t,		hplus	));
 		list.add(getPlanner("GFS hmax",	Method.GOAL_FIRST,			t,		hmax	));
 		list.add(getPlanner("GFS rp",	Method.GOAL_FIRST,			t,		rp		));
+
+		list.add(getPlanner("BFS cus",		Method.BEST_FIRST,			fow_pruning_recurse,		reach	));
+		list.add(getPlanner("EFS cus",		Method.EXPLANATION_FIRST,	fow_pruning_recurse,		reach	));
+		list.add(getPlanner("GFS cus",		Method.GOAL_FIRST,			fow_pruning_recurse,		reach	));
+		list.add(getPlanner("A* h+ cus",	Method.BEST_FIRST,			fow_pruning_recurse,		hplus	));
+		list.add(getPlanner("A* hmax cus",	Method.BEST_FIRST,			fow_pruning_recurse,		hmax	));
+		list.add(getPlanner("A* rp cus",	Method.BEST_FIRST,			fow_pruning_recurse,		rp		));
+		list.add(getPlanner("EFS h+ cus",	Method.EXPLANATION_FIRST,	fow_pruning_recurse,		hplus	));
+		list.add(getPlanner("EFS hmax cus",	Method.EXPLANATION_FIRST,	fow_pruning_recurse,		hmax	));
+		list.add(getPlanner("EFS rp cus",	Method.EXPLANATION_FIRST,	fow_pruning_recurse,		rp		));
+		list.add(getPlanner("GFS h+ cus",	Method.GOAL_FIRST,			fow_pruning_recurse,		hplus	));
+		list.add(getPlanner("GFS hmax cus",	Method.GOAL_FIRST,			fow_pruning_recurse,		hmax	));
+		list.add(getPlanner("GFS rp cus",	Method.GOAL_FIRST,			fow_pruning_recurse,		rp		));
+
 		return list;
 	}
 	
@@ -218,7 +284,50 @@ public class Main {
 		report.setStart();
 		suite.run(status);
 		report.setEnd();
+
+		Field f = suite.getClass().getDeclaredField("tests");
+		f.setAccessible(true);
+		TestSuite.Test[] tests = (TestSuite.Test[]) f.get(suite);
+
+		for(TestSuite.Test t: tests) {
+			Field field = t.getClass().getDeclaredField("result");
+			field.setAccessible(true);
+			@SuppressWarnings("unchecked")
+			Result<CompiledAction> result = (Result<CompiledAction>)field.get(t);
+			if(result != null) {
+				if(result.solution != null) {
+					appendTextToTimestampedFile(t.problem.name + "_" + t.planner.name, "\n\n****** Start:"+ t.problem.name + " , run: " + t.run + " , planner: " + t.planner.name + " ******\n\n" + result.solution.toString() + "\n***********************************");
+				}
+			}
+		}
+
 		System.out.println("Sabre Benchmark tests ended on " + ZonedDateTime.now());
 		return report;
+	}
+
+	public static void appendTextToTimestampedFile(String type, String text) {
+		String directoryPath = "./results/yielded_solutions/" + Main.fileName;
+		File directory = new File(directoryPath);
+
+		if (!directory.exists()) {
+			if (directory.mkdirs()) {
+				System.out.println("Directory created successfully: " + directoryPath);
+			} else {
+				System.err.println("Failed to create directory: " + directoryPath);
+			}
+		} else {
+			System.out.println("Directory already exists: " + directoryPath);
+		}
+
+		// Append text to file
+		String filePath = directoryPath + "/" + type + "_" + Main.fileName + "_sol.txt";
+
+
+		try (FileWriter writer = new FileWriter(filePath.replaceAll("\\*", "star"), true)) {
+			writer.write(text);
+			System.out.println("Text appended to: " + Main.fileName);
+		} catch (IOException e) {
+			System.err.println("Failed to write to file: " + e.getMessage());
+		}
 	}
 }

@@ -1,0 +1,101 @@
+
+
+****** Start:space_any , run: 1 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 2 , planner: EFS rp ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+make_peace(Lizard, Zoe, Cave)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) != Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 3 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 4 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 5 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 6 , planner: EFS rp ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+make_peace(Lizard, Zoe, Cave)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) != Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 7 , planner: EFS rp ******
+
+teleport_from_ship(Zoe, Ship, Surface)
+| walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+walk(Zoe, Surface, Cave)
+| make_peace(Lizard, Zoe, Cave)
+| | goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+make_peace(Lizard, Zoe, Cave)
+| goal(Lizard, relationship(Lizard, Zoe) == 1 & safe(Lizard) == True & status(Lizard) == Healthy)
+| goal(Zoe, relationship(Zoe, Lizard) == 1 & safe(Zoe) == True & status(Zoe) == Healthy)
+goal(relationship(Zoe, Lizard) > 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) != Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 8 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 9 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 10 , planner: EFS rp ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************

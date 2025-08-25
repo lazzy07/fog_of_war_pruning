@@ -1,0 +1,6372 @@
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 15; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node15
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node14
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 16; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node16
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 17; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node17
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 18; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node18
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 27; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 10; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 21; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node21
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 22; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node22
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 23; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node23
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 24; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node24
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 25; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node25
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 3; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node3
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 15; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node15
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node14
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 16; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node16
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 17; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node17
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 18; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node18
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 27; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 15; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node15
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node14
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 16; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node16
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 17; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node17
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 18; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node18
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 27; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 10; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 21; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node21
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 22; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node22
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 23; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node23
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 24; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node24
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 25; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node25
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 10; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 21; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node21
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 22; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node22
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 23; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node23
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 24; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node24
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 25; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node25
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 10; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 21; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node21
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 22; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node22
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 23; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node23
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 24; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node24
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 25; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node25
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=2; character=Zoe; root=4; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=2; character=Zoe; root=4; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 8; trunk=2; character=Zoe; root=4; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 10; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node10
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 11; trunk=2; character=Zoe; root=4; action=walk(Zoe, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node11
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Cave, Surface)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 12; trunk=2; character=Zoe; root=4; action=attack(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node12
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 13; trunk=2; character=Zoe; root=4; action=make_peace(Zoe, Lizard, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Zoe, Lizard, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node13
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Zoe, Lizard, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 21; trunk=2; character=Zoe; root=4; action=attack(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: attack(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node21
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: attack(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 22; trunk=2; character=Zoe; root=4; action=make_peace(Lizard, Zoe, Cave); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: make_peace(Lizard, Zoe, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node22
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: make_peace(Lizard, Zoe, Cave)
+	Action bitset: {0, 1, 3}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 23; trunk=2; character=Zoe; root=4; action=walk(Lizard, Cave, Surface); temporal=3; explanation=3; length=3; epistemic=1; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node23
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 24; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node24
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 25; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node25
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 26; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node26
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 28; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node28
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node27
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 3; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node3
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 3; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node3
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 0; trunk=null; character=null; root=0; action=null; temporal=0; explanation=0; length=0; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: null
+((((((((((((((Recursion Step))))))))))))))
+getAction() returned null, hence we are at the root node, NodeID: 0
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 2; trunk=null; character=null; root=0; action=teleport_from_ship(Zoe, Ship, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_from_ship(Zoe, Ship, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node2
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node1
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_from_ship(Zoe, Ship, Surface)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 3; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node3
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 4; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=1; explanation=1; length=1; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node4
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 5; trunk=null; character=null; root=0; action=teleport_to_ship(Zoe, Surface, Ship); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: teleport_to_ship(Zoe, Surface, Ship)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node5
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: teleport_to_ship(Zoe, Surface, Ship)
+	Action bitset: {0, 2, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 6; trunk=null; character=null; root=0; action=walk(Zoe, Surface, Cave); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Zoe, Surface, Cave)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node6
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Zoe, Surface, Cave)
+	Action bitset: {0, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {0}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : true
+
+Not pruned, VALID PLAN!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 7; trunk=null; character=null; root=0; action=walk(Lizard, Cave, Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: walk(Lizard, Cave, Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node7
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: walk(Lizard, Cave, Surface)
+	Action bitset: {1, 3, 4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+
+
+************************ Node Start *****************************
+Current Node :
+[Search Node: 9; trunk=null; character=null; root=0; action=begin_erupt(Surface); temporal=2; explanation=2; length=2; epistemic=0; cost=0.0; heuristic=0.0]
+
+^^^^^^^^^^Problem stats^^^^^^^^^^^^^^^
+Name: space_two
+
+Protagonists:
+	Protagonist name: Zoe
+	Entity ID: 0
+
+InitialBitset: {0}
+^^^^^^^^^^Problem stats end^^^^^^^^^^^^^^^
+
+##### Start of the pruning algorithm #####
+
+
+******************* Recursion Started ***********************
+
+Current action is: begin_erupt(Surface)
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node9
+This is a dummy action, continue with the recursion.
+((((((((((((((Recursion Step))))))))))))))
+getAction() is not null for Node8
+This is not a dummy action, hence need to process, ^^^^^^ First action check ^^^^^^^^^^^
+The first action is found, action: begin_erupt(Surface)
+	Action bitset: {4}
+	bitSet from prev actions: {0}
+	 # Resulting bitset: {}
+
+##### End of the pruning algorithm ######
+Pruning algorithm determined that the plan is valid? : false
+
+Pruned, NODE PRUNED!!!!!!!
+
+************************ Node End *****************************
+

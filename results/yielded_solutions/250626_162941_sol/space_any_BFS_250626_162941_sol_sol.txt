@@ -1,0 +1,71 @@
+
+
+****** Start:space_any , run: 1 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 2 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 3 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 4 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 5 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 6 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 7 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 8 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 9 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
+
+****** Start:space_any , run: 10 , planner: BFS ******
+
+begin_erupt(Surface)
+erupt(Surface)
+goal(relationship(Zoe, Lizard) <= 0 & status(Zoe) != Dead & status(Lizard) != Dead & status(Surface) == Uninhabitable)
+***********************************
